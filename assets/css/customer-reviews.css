@@ -1,0 +1,1039 @@
+/* ==========================================================================
+   CSS FILE: customer-reviews.css
+   PURPOSE: Exact Match to Standee & Google Reviews Widget (Image 2 Target)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Page Background: Warm Cream / Beige (matching Image 2) */
+.cr-page-wrapper {
+    background-color: #F6EFE9 !important;
+    padding: 24px 15px 60px !important;
+    min-height: calc(100vh - 400px);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Minimal Breadcrumb above Master Card (matching Image 2) */
+.cr-breadcrumb-simple {
+    max-width: 1060px;
+    margin: 0 auto 12px;
+    padding: 0 4px;
+    font-size: 12px;
+    color: #64748B;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.cr-breadcrumb-simple a {
+    color: #475569;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: color 0.2s;
+}
+
+.cr-breadcrumb-simple a:hover {
+    color: var(--primary-red, #ED1C24);
+}
+
+.cr-bc-sep {
+    color: #94A3B8;
+    font-size: 13px;
+}
+
+.cr-bc-current {
+    color: #64748B;
+    font-weight: 600;
+}
+
+/* Master White Card Container */
+.cr-master-card {
+    background: #FFFFFF !important;
+    border-radius: 20px !important;
+    box-shadow: 0 4px 25px rgba(180, 160, 140, 0.12) !important;
+    border: 1px solid #ECE7E1 !important;
+    max-width: 1060px;
+    margin: 0 auto !important;
+    padding: 24px 28px 32px !important;
+    box-sizing: border-box !important;
+}
+
+/* Top Header Bar inside Master Card */
+.cr-master-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding-bottom: 18px !important;
+    margin-bottom: 22px !important;
+    border-bottom: 1px solid #F1ECE6 !important;
+    flex-wrap: wrap !important;
+    gap: 16px !important;
+}
+
+/* Brand Logo Box in Master Header (Soft warm tinted box like Image 2) */
+.cr-header-brand-box {
+    background: #FAF3EC;
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: 1px solid #F0E6DC;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-logo-img {
+    height: 40px !important;
+    width: auto !important;
+    object-fit: contain !important;
+}
+
+/* Center Pill: Google 5.0 Rated Review us on Google */
+.cr-header-pill-badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    background: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 50px !important;
+    padding: 6px 14px 6px 10px !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04) !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+}
+
+.cr-header-pill-badge:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important;
+    transform: translateY(-1px) !important;
+    border-color: #CBD5E1 !important;
+}
+
+.cr-google-g-circle {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFFFFF;
+}
+
+.cr-google-g-circle svg {
+    width: 16px;
+    height: 16px;
+}
+
+.cr-pill-rating-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.cr-pill-stars {
+    color: #FBBC05;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.cr-pill-score {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.cr-pill-callout {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1E293B;
+    margin-left: 2px;
+}
+
+.cr-pill-arrow-btn {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #1A73E8;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    margin-left: 2px;
+}
+
+.cr-header-partner a {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.cr-header-partner a:hover {
+    transform: scale(1.03);
+    opacity: 0.92;
+}
+
+.cr-header-partner .cr-partner-logo {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Two Column Grid */
+.cr-main-grid {
+    display: grid !important;
+    grid-template-columns: 370px minmax(0, 1fr) !important;
+    gap: 24px !important;
+    align-items: start !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* ==========================================================================
+   LEFT COLUMN
+   ========================================================================== */
+.cr-left-col {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 18px !important;
+    width: 100% !important;
+    max-width: 370px !important;
+    box-sizing: border-box !important;
+}
+
+/* Card 1: Standee Card */
+.cr-standee-card {
+    background: #FFFFFF !important;
+    border: 2px solid #EADBCE !important;
+    border-radius: 18px !important;
+    padding: 22px 18px 16px !important;
+    box-shadow: 0 4px 16px rgba(220, 200, 180, 0.12) !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+}
+
+.cr-standee-title {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    color: #2D3748 !important;
+    margin-bottom: 6px !important;
+    letter-spacing: -0.2px !important;
+}
+
+.cr-google-brand-logo {
+    font-size: 30px !important;
+    font-weight: 700 !important;
+    font-family: 'Product Sans', 'Inter', sans-serif !important;
+    letter-spacing: -0.5px !important;
+    display: inline-block !important;
+    line-height: 1.1 !important;
+    margin-bottom: 4px !important;
+}
+
+.cr-g-blue { color: #4285F4; }
+.cr-g-red { color: #EA4335; }
+.cr-g-yellow { color: #FBBC05; }
+.cr-g-green { color: #34A853; }
+
+.cr-standee-stars {
+    color: #FBBC05 !important;
+    font-size: 20px !important;
+    letter-spacing: 3px !important;
+    margin-bottom: 6px !important;
+}
+
+.cr-standee-scan-prompt {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #334155 !important;
+    margin-bottom: 14px !important;
+}
+
+/* QR Box with phone scanner illustration */
+.cr-qr-scanner-box {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 14px !important;
+    margin: 0 auto 10px !important;
+    padding: 10px 16px !important;
+    background: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03) !important;
+}
+
+.cr-phone-scan-graphic {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.cr-phone-svg {
+    width: 32px !important;
+    height: 48px !important;
+}
+
+.cr-qr-img {
+    width: 140px !important;
+    height: 140px !important;
+    display: block !important;
+    object-fit: contain !important;
+}
+
+.cr-standee-domain {
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #64748B !important;
+    margin-bottom: 10px !important;
+    text-decoration: underline !important;
+    display: inline-block !important;
+    transition: color 0.2s !important;
+}
+
+.cr-standee-domain:hover {
+    color: #1A73E8 !important;
+}
+
+/* Google 4-Color Stripe Bar */
+.cr-color-stripe {
+    display: flex !important;
+    height: 3.5px !important;
+    border-radius: 3px !important;
+    overflow: hidden !important;
+    width: 80% !important;
+    margin: 0 auto 12px !important;
+}
+
+.cr-stripe-seg {
+    flex: 1 !important;
+    height: 100% !important;
+}
+.cr-stripe-blue { background-color: #4285F4 !important; }
+.cr-stripe-red { background-color: #EA4335 !important; }
+.cr-stripe-yellow { background-color: #FBBC05 !important; }
+.cr-stripe-green { background-color: #34A853 !important; }
+
+.cr-standee-download-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-size: 11.5px !important;
+    font-weight: 600 !important;
+    color: #64748B !important;
+    background: none !important;
+    border: none !important;
+    cursor: pointer !important;
+    text-decoration: none !important;
+    padding: 4px 8px !important;
+    border-radius: 4px !important;
+    transition: all 0.2s ease !important;
+}
+
+.cr-standee-download-link:hover {
+    color: #1A73E8 !important;
+    background: #F8F5F0 !important;
+}
+
+/* Card 2: 1-Click 5-Star Review Helper */
+.cr-helper-card {
+    background: #FAF7F2 !important; /* Soft warm beige background from Image 2 */
+    border: 1.5px solid #EADBCE !important;
+    border-radius: 18px !important;
+    padding: 18px 16px 20px !important;
+    box-shadow: 0 4px 16px rgba(220, 200, 180, 0.1) !important;
+    box-sizing: border-box !important;
+}
+
+.cr-helper-title {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    color: #2D3748 !important;
+    text-align: center !important;
+    margin-bottom: 3px !important;
+}
+
+.cr-helper-desc {
+    font-size: 11px !important;
+    color: #718096 !important;
+    text-align: center !important;
+    margin-bottom: 12px !important;
+    line-height: 1.4 !important;
+}
+
+/* Inner White Box inside Helper Card */
+.cr-helper-inner-box {
+    background: #FFFFFF !important;
+    border: 1px solid #E8DFD5 !important;
+    border-radius: 10px !important;
+    padding: 12px 14px !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02) !important;
+}
+
+.cr-helper-header-row {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    margin-bottom: 8px !important;
+}
+
+.cr-helper-badge-lbl {
+    font-size: 11.5px !important;
+    font-weight: 700 !important;
+    color: #D97706 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+}
+
+.cr-copy-text-btn {
+    background: transparent !important;
+    border: none !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    color: #718096 !important;
+    cursor: pointer !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    padding: 2px 6px !important;
+    border-radius: 4px !important;
+    transition: all 0.2s !important;
+}
+
+.cr-copy-text-btn:hover {
+    color: #1E293B !important;
+    background: #F1ECE6 !important;
+}
+
+/* Category Pills Row */
+.cr-categories-wrap {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+    margin-bottom: 10px !important;
+}
+
+.cr-cat-pill {
+    background: #FFFFFF !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 20px !important;
+    padding: 4px 11px !important;
+    font-size: 10.5px !important;
+    font-weight: 600 !important;
+    color: #475569 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.cr-cat-pill:hover {
+    border-color: #94A3B8 !important;
+    color: #0F172A !important;
+}
+
+.cr-cat-pill.active {
+    background: #181E29 !important;
+    color: #FFFFFF !important;
+    border-color: #181E29 !important;
+}
+
+/* Quote box */
+.cr-review-quote-box {
+    font-size: 11.5px !important;
+    line-height: 1.5 !important;
+    color: #4A5568 !important;
+    font-style: italic !important;
+    min-height: 68px !important;
+    transition: opacity 0.15s ease !important;
+}
+
+/* Black Master Action Button */
+.cr-master-action-btn {
+    width: 100% !important;
+    background: #181E29 !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 25px !important;
+    padding: 11px 20px !important;
+    font-size: 12.5px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    transition: all 0.2s ease !important;
+    text-decoration: none !important;
+    margin-top: 14px !important;
+    box-sizing: border-box !important;
+}
+
+.cr-master-action-btn:hover {
+    background: #000000 !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22) !important;
+    color: #FFFFFF !important;
+}
+
+.cr-master-action-btn i.fa-star {
+    color: #FBBC05 !important;
+    font-size: 12px !important;
+}
+
+.cr-maps-sublink {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    color: #718096 !important;
+    margin-top: 8px !important;
+    text-decoration: none !important;
+    transition: color 0.2s !important;
+}
+
+.cr-maps-sublink:hover {
+    color: #1A73E8 !important;
+}
+
+/* ==========================================================================
+   RIGHT COLUMN: What Our Happy Customers Say
+   ========================================================================== */
+.cr-right-col {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+
+.cr-reviews-widget-card {
+    background: #FFFFFF !important;
+    border: 1.5px solid #EADBCE !important;
+    border-radius: 18px !important;
+    padding: 26px 24px 26px !important;
+    box-shadow: 0 4px 16px rgba(220, 200, 180, 0.12) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    height: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+
+.cr-widget-top-container {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.cr-widget-top-section {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    width: 100% !important;
+    margin-bottom: 6px !important;
+}
+
+.cr-top-center-badge {
+    background: #FEF3C7 !important;
+    border: 1px solid #FDE68A !important;
+    border-radius: 50px !important;
+    padding: 4px 14px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    color: #92400E !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    margin: 0 auto 10px auto !important;
+}
+
+.cr-widget-heading {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    color: #2D3748 !important;
+    text-align: center !important;
+    width: 100% !important;
+    margin: 0 0 4px 0 !important;
+    letter-spacing: -0.3px !important;
+}
+
+.cr-widget-subheading {
+    font-size: 11.5px !important;
+    color: #718096 !important;
+    text-align: center !important;
+    width: 100% !important;
+    margin: 0 0 20px 0 !important;
+}
+
+/* Summary Bar */
+.cr-widget-summary-bar {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding-bottom: 14px !important;
+    border-bottom: 1px solid #F1ECE6 !important;
+    margin-bottom: 20px !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+}
+
+.cr-summary-brand-title {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #1E293B !important;
+}
+
+.cr-summary-score-row {
+    display: flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+}
+
+.cr-summary-numeric {
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    color: #1E293B !important;
+}
+
+.cr-summary-stars {
+    color: #FBBC05 !important;
+    font-size: 13px !important;
+    letter-spacing: 1px !important;
+}
+
+.cr-summary-count {
+    font-size: 11px !important;
+    color: #718096 !important;
+}
+
+.cr-review-on-google-btn {
+    background: #1A73E8 !important;
+    color: #FFFFFF !important;
+    font-size: 12.5px !important;
+    font-weight: 600 !important;
+    padding: 8px 18px !important;
+    border-radius: 50px !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    box-shadow: 0 2px 8px rgba(26, 115, 232, 0.25) !important;
+    transition: all 0.2s ease !important;
+}
+
+.cr-review-on-google-btn:hover {
+    background: #1557B0 !important;
+    color: #FFFFFF !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Reviews Carousel Wrapper & Viewport (STRICT OVERFLOW HIDDEN) */
+.cr-carousel-wrapper {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin-bottom: 12px !important;
+}
+
+.cr-carousel-viewport {
+    overflow: hidden !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    border-radius: 12px !important;
+    position: relative !important;
+}
+
+.cr-carousel-track {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: 14px !important;
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+    will-change: transform !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.cr-review-card {
+    box-sizing: border-box !important;
+    background: #FAFAFA !important;
+    border: 1px solid #ECE7E1 !important;
+    border-radius: 12px !important;
+    padding: 16px 14px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    min-height: 160px !important;
+    width: calc((100% - 14px) / 2) !important;
+    min-width: calc((100% - 14px) / 2) !important;
+    max-width: calc((100% - 14px) / 2) !important;
+    flex: 0 0 calc((100% - 14px) / 2) !important;
+    transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.cr-review-card:hover {
+    background: #FFFFFF !important;
+    border-color: #CBD5E1 !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03) !important;
+}
+
+.cr-review-header {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    margin-bottom: 8px !important;
+}
+
+.cr-user-avatar {
+    width: 36px !important;
+    height: 36px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+    color: #FFFFFF !important;
+    position: relative !important;
+    flex-shrink: 0 !important;
+}
+
+.cr-avatar-badge {
+    position: absolute !important;
+    bottom: -2px !important;
+    right: -2px !important;
+    width: 13px !important;
+    height: 13px !important;
+    background: #FFFFFF !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2) !important;
+}
+
+.cr-avatar-badge svg {
+    width: 9px !important;
+    height: 9px !important;
+}
+
+.cr-user-info {
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+}
+
+.cr-user-name {
+    font-size: 12.5px !important;
+    font-weight: 700 !important;
+    color: #1E293B !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    white-space: nowrap !important;
+}
+
+.cr-verified-check {
+    color: #1D9BF0 !important;
+    font-size: 11px !important;
+}
+
+.cr-review-time {
+    font-size: 10px !important;
+    color: #94A3B8 !important;
+}
+
+.cr-review-stars {
+    color: #FBBC05 !important;
+    font-size: 12px !important;
+    letter-spacing: 1px !important;
+    margin-bottom: 6px !important;
+}
+
+.cr-review-body {
+    font-size: 11.5px !important;
+    line-height: 1.45 !important;
+    color: #334155 !important;
+    flex-grow: 1 !important;
+}
+
+.cr-read-more-toggle {
+    color: #1A73E8 !important;
+    font-weight: 600 !important;
+    background: none !important;
+    border: none !important;
+    cursor: pointer !important;
+    font-size: 11px !important;
+    padding: 0 !important;
+    margin-left: 3px !important;
+}
+
+.cr-read-more-toggle:hover {
+    text-decoration: underline !important;
+}
+
+/* Next / Prev Nav Circular Buttons */
+.cr-carousel-nav-btn {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 50% !important;
+    background: #FFFFFF !important;
+    border: 1px solid #CBD5E1 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12) !important;
+    color: #334155 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    z-index: 20 !important;
+    font-size: 11px !important;
+    transition: all 0.2s ease !important;
+}
+
+.cr-carousel-nav-btn:hover {
+    background: #0F172A !important;
+    color: #FFFFFF !important;
+    border-color: #0F172A !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+}
+
+.cr-nav-prev {
+    left: -8px !important;
+}
+
+.cr-nav-next {
+    right: -8px !important;
+}
+
+/* Dots indicator */
+.cr-dots-wrap {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 5px !important;
+    margin-bottom: 18px !important;
+}
+
+.cr-dot {
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: #CBD5E1 !important;
+    cursor: pointer !important;
+    transition: all 0.25s ease !important;
+}
+
+.cr-dot.active {
+    background: #1E293B !important;
+    width: 14px !important;
+    border-radius: 4px !important;
+}
+
+/* Big Green WhatsApp Button */
+.cr-whatsapp-enquire-btn {
+    align-self: center !important;
+    background: #25D366 !important;
+    color: #FFFFFF !important;
+    font-size: 13.5px !important;
+    font-weight: 700 !important;
+    padding: 12px 28px !important;
+    border-radius: 50px !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35) !important;
+    transition: all 0.2s ease !important;
+    margin: 0 auto !important;
+}
+
+.cr-whatsapp-enquire-btn:hover {
+    background: #20BA5A !important;
+    color: #FFFFFF !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.45) !important;
+}
+
+.cr-whatsapp-enquire-btn i {
+    font-size: 17px !important;
+}
+
+/* Toast */
+.cr-toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: #0F172A;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 12.5px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    z-index: 100000;
+    opacity: 0;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+}
+
+.cr-toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+.cr-toast i {
+    color: #34A853;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .cr-main-grid {
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+    }
+
+    .cr-review-card {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .cr-master-header {
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .cr-master-card {
+        padding: 16px 14px 24px !important;
+        border-radius: 14px !important;
+    }
+
+    .cr-header-pill-badge {
+        flex-direction: column !important;
+        border-radius: 14px !important;
+        width: 100% !important;
+        padding: 8px 12px !important;
+    }
+
+    .cr-widget-summary-bar {
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+}
+
+/* Print */
+@media print {
+    body * {
+        visibility: hidden !important;
+    }
+    
+    #printableStandee, #printableStandee * {
+        visibility: visible !important;
+    }
+    
+    #printableStandee {
+        position: absolute;
+        left: 50% !important;
+        top: 50% !important;
+        transform: translate(-50%, -50%) !important;
+        width: 360px !important;
+        padding: 24px !important;
+        border: 2px solid #000 !important;
+        box-shadow: none !important;
+        background: #FFF !important;
+    }
+    
+    .cr-standee-download-link {
+        display: none !important;
+    }
+}
+
+        /* Elfsight Google Reviews Widget Container */
+        .elfsight-widget-wrap {
+            width: 100% !important;
+            min-height: 240px !important;
+            text-align: left !important;
+            box-sizing: border-box !important;
+            margin-bottom: 16px !important;
+            position: relative !important;
+        }
+
+        /* Hide attached review photos inside Elfsight widget & collapse blank space */
+        .elfsight-widget-wrap [class*="Photos"],
+        .elfsight-widget-wrap [class*="photos"],
+        .elfsight-widget-wrap [class*="Media"],
+        .elfsight-widget-wrap [class*="media"],
+        .elfsight-widget-wrap [class*="Attachments"],
+        .elfsight-widget-wrap [class*="attachments"],
+        .elfsight-widget-wrap [class*="ReviewImages"],
+        .elfsight-widget-wrap [class*="review-images"] {
+            display: none !important;
+            height: 0 !important;
+            min-height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .elfsight-widget-wrap [class*="Review"],
+        .elfsight-widget-wrap [class*="Card"] {
+            height: auto !important;
+            min-height: 0 !important;
+        }
+
+        /* Hide duplicate widget title inside Elfsight widget */
+        .elfsight-widget-wrap [class*="WidgetTitle" i] {
+            display: none !important;
+        }
+
+        /* Hide owner toolbar/watermark if present */
+        .elfsight-widget-wrap [class*="BadgeContainer"],
+        .elfsight-widget-wrap [class*="badge-container"],
+        .elfsight-widget-wrap [class*="OwnerPanel"],
+        .elfsight-widget-wrap [class*="owner-panel"],
+        .elfsight-widget-wrap [class*="WidgetToolbar"],
+        .elfsight-widget-wrap [class*="widget-toolbar"],
+        .elfsight-widget-wrap [class*="AdminPanel"],
+        .elfsight-widget-wrap [class*="admin-panel"],
+        .elfsight-widget-wrap [class*="Toolbar"],
+        .elfsight-widget-wrap [class*="toolbar"],
+        .elfsight-widget-wrap a[href*="elfsight.com"][class*="Badge"] {
+            display: none !important;
+            height: 0 !important;
+            visibility: hidden !important;
+        }

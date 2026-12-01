@@ -1,0 +1,1150 @@
+/* ==========================================================================
+   CSS FILE: about.css
+   HTML FILE: about.html (About Us Page)
+   DESCRIPTION: About Us Page sathi aslele sarv unique styles ya file madhe ahet.
+   THEME: High-Voltage Red (#ED1C24) & Electric Cyan (#00AEEF)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   GLOBAL CSS VARIABLES (About Page Colors & Tokens)
+   -------------------------------------------------------------------------- */
+:root {
+    --abt-red: #ED1C24;
+    --abt-red-hover: #C90E15;
+    --abt-blue: #00AEEF;
+    --abt-blue-dark: #07192B;
+    --abt-navy: #07121F;
+    --abt-navy-light: #0B2240;
+    --abt-bg-light: #F4F7FA;
+    --abt-text-dark: #1E293B;
+    --abt-text-muted: #64748B;
+    --abt-border: #E2E8F0;
+    --abt-transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================================================================
+   HTML FILE: about.html
+   SECTION 1: GLOBE-STYLE ZOOMING HERO SLIDER (Section Class: .globe-hero-section)
+   👉 Kashi olakhaychi: Top dark banner, Ken Burns zoom background animation & Breadcrumb
+   ========================================================================== */
+.globe-hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 380px;
+    padding: 95px 0 30px 0;
+    overflow: hidden;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    border-bottom: 3px solid rgba(237, 28, 36, 0.4);
+    background: var(--abt-navy);
+}
+
+/* Background Image Carousel Track */
+.globe-bg-slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.globe-bg-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transform: scale(1.3);
+    transition: opacity 1s ease-in-out;
+}
+
+.globe-bg-slide.active {
+    opacity: 1;
+    animation: kenBurnsZoomInOut 6.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+/* Ken Burns Zoom In & Out Keyframe */
+@keyframes kenBurnsZoomInOut {
+    0% {
+        transform: scale(1.35);
+        opacity: 0.3;
+        filter: brightness(1.2);
+    }
+    18% {
+        opacity: 1;
+        filter: brightness(1.0);
+    }
+    100% {
+        transform: scale(1.0);
+        opacity: 1;
+        filter: brightness(1.0);
+    }
+}
+
+.globe-dark-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    background: linear-gradient(90deg, rgba(7, 18, 31, 0.88) 0%, rgba(7, 18, 31, 0.65) 45%, rgba(7, 18, 31, 0.4) 100%);
+}
+
+.globe-hero-container {
+    position: relative;
+    z-index: 5;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+/* Hero Top Breadcrumb (Home > About Us) */
+.side-hero-breadcrumb-wrapper {
+    margin-bottom: 12px;
+}
+
+/* Hero Center Headings & Buttons */
+.about-hero-wrapper {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.about-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 18px;
+    border-radius: 30px;
+    border: 1px solid rgba(237, 28, 36, 0.4);
+    background: rgba(237, 28, 36, 0.15);
+    color: #FF7A7A;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.about-hero-title {
+    font-family: var(--font-heading, 'Inter', sans-serif);
+    font-size: clamp(2rem, 3.5vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+    text-transform: none;
+    letter-spacing: -0.02em;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+}
+
+.about-title-red {
+    color: #ED1C24 !important;
+}
+
+.about-hero-desc {
+    font-size: clamp(0.95rem, 2vw, 1.1rem);
+    line-height: 1.7;
+    color: #E2E8F0;
+    margin-bottom: 28px;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.globe-cta-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn-globe-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 35px;
+    padding: 6px 24px 6px 8px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.9rem;
+    letter-spacing: 0.8px;
+    backdrop-filter: blur(8px);
+    transition: var(--abt-transition);
+}
+
+.btn-globe-action .globe-icon-circle {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--abt-red);
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    box-shadow: 0 0 12px rgba(237, 28, 36, 0.6);
+    transition: transform 0.3s ease;
+}
+
+.btn-globe-action:hover {
+    background: rgba(237, 28, 36, 0.9);
+    border-color: var(--abt-red);
+    color: #FFFFFF;
+    box-shadow: 0 8px 25px rgba(237, 28, 36, 0.5);
+    transform: translateY(-2px);
+}
+
+.btn-globe-action:hover .globe-icon-circle {
+    transform: translateX(4px);
+    background: #FFFFFF;
+    color: var(--abt-red);
+}
+
+.btn-chetana-blue-outline {
+    border: 1.5px solid #00C6FF !important;
+    color: #00C6FF !important;
+    background: rgba(0, 198, 255, 0.08) !important;
+    backdrop-filter: blur(8px);
+    transition: var(--abt-transition);
+}
+
+.btn-chetana-blue-outline:hover {
+    background: #00C6FF !important;
+    color: #07192B !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 198, 255, 0.35);
+}
+
+/* ==========================================================================
+   HTML FILE: about.html
+   SECTION 2: COMPANY STORY & MENTOR LEADERSHIP (Section ID: #about)
+   👉 Kashi olakhaychi: Est. 2013 badge, Company background, Mentor quote, Product collage
+   ========================================================================== */
+.about-section {
+    position: relative;
+    background-color: #FFFFFF;
+}
+
+.about-card-container {
+    background: linear-gradient(135deg, #F0F6FF 0%, #E8F1FD 50%, #F5F9FF 100%);
+    border: 1px solid #D6E4F8;
+    border-radius: 32px;
+    padding: 50px 45px;
+    box-shadow: 0 20px 50px rgba(11, 42, 74, 0.05);
+}
+
+.about-redesign-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.about-eyebrow-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #FFEBEE;
+    color: var(--abt-red);
+    border: 1px solid #FFCDD2;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 18px;
+}
+
+.about-main-headline {
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    font-weight: 900;
+    color: #07192B;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+}
+
+.headline-highlight-text {
+    color: #07192B;
+    background: none;
+    -webkit-background-clip: unset;
+    -webkit-text-fill-color: #07192B;
+    font-weight: 900;
+}
+
+/* Company Story Card with Badges */
+.company-story-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.story-lead-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(237, 28, 36, 0.2);
+    border-left: 4px solid #ED1C24;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.story-header-badges {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.est-badge {
+    background: linear-gradient(135deg, #ED1C24 0%, #C01018 100%);
+    color: #FFFFFF;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.role-badge {
+    background: rgba(0, 198, 255, 0.1);
+    border: 1px solid rgba(0, 198, 255, 0.25);
+    color: #0088CC;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.story-intro-p {
+    font-size: 0.98rem;
+    color: #334155;
+    line-height: 1.65;
+    margin-bottom: 0;
+}
+
+.client-commitment-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 198, 255, 0.2);
+    border-left: 4px solid #00C6FF;
+    border-radius: 14px;
+    padding: 16px 20px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.commitment-icon-box {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(0, 198, 255, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    color: #0088CC;
+}
+
+.commitment-title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #0F172A;
+    margin-bottom: 6px;
+}
+
+.commitment-desc {
+    font-size: 0.98rem;
+    color: #334155;
+    line-height: 1.65;
+    margin: 0;
+}
+
+/* Mentor Leadership Highlight Card */
+.mentor-highlight-card {
+    background: linear-gradient(135deg, rgba(237, 28, 36, 0.05) 0%, rgba(0, 198, 255, 0.08) 100%);
+    border-left: 4px solid var(--abt-red);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin: 20px 0 24px 0;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    position: relative;
+    overflow: hidden;
+}
+
+.mentor-card-icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    box-shadow: 0 4px 14px rgba(237, 28, 36, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    color: var(--abt-red);
+}
+
+.mentor-label {
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: var(--abt-red);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+
+.mentor-name {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #07192B;
+    margin-bottom: 6px;
+}
+
+.mentor-quote {
+    font-size: 0.88rem;
+    color: #475569;
+    line-height: 1.55;
+    margin: 0;
+    font-style: italic;
+}
+
+/* Right Collage Image Grid */
+.about-right-collage {
+    position: relative;
+}
+
+.collage-outer-glow {
+    position: relative;
+    border-radius: 28px;
+    padding: 12px;
+    background: linear-gradient(135deg, rgba(237, 28, 36, 0.2) 0%, rgba(0, 174, 239, 0.25) 100%);
+}
+
+.collage-grid-modern {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.collage-tile {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    border: 2px solid #FFFFFF;
+    transition: var(--abt-transition);
+}
+
+.collage-tile:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.2);
+}
+
+.collage-tile img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.tile-badge {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+    background: rgba(7, 25, 43, 0.85);
+    backdrop-filter: blur(6px);
+    color: #FFFFFF;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-floating-bubble {
+    position: absolute;
+    bottom: -20px;
+    right: 15px;
+    background: #07192B;
+    border: 2px solid #ED1C24;
+    border-radius: 20px;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.3);
+    z-index: 4;
+}
+
+.stat-bubble-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(237, 28, 36, 0.2);
+    color: #ED1C24;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.stat-bubble-info h3 {
+    color: #FFFFFF;
+    font-size: 1.3rem;
+    font-weight: 900;
+    margin: 0;
+    line-height: 1;
+}
+
+.stat-bubble-info p {
+    color: #94A3B8;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin: 4px 0 0 0;
+    text-transform: uppercase;
+}
+
+/* ==========================================================================
+   HTML FILE: about.html
+   SECTION 3: STATS COUNTER STRIP (Dark Blue Strip with 4 Key Numbers)
+   👉 Kashi olakhaychi: 1000+ Clients, 10+ Years, 100% Quality
+   ========================================================================== */
+.stats-strip.dark-tech-strip {
+    position: relative;
+    background: linear-gradient(135deg, #07192B 0%, #0B192C 50%, #030C16 100%);
+    padding: 36px 0;
+    overflow: hidden;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stats-glow-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 250px;
+    background: radial-gradient(ellipse, rgba(0, 174, 239, 0.12) 0%, rgba(237, 28, 36, 0.08) 50%, transparent 80%);
+    pointer-events: none;
+}
+
+.stats-grid-tech {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.stat-item-tech {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 14px;
+}
+
+.stat-icon-tech-wrap {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: var(--abt-blue);
+    transition: var(--abt-transition);
+}
+
+.stat-item-tech:hover .stat-icon-tech-wrap {
+    background: var(--abt-red);
+    color: #FFFFFF;
+    border-color: var(--abt-red);
+    transform: scale(1.1) rotate(5deg);
+}
+
+.stat-num-tech {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #FFFFFF;
+    line-height: 1;
+    font-family: var(--font-heading, 'Inter', sans-serif);
+}
+
+.stat-plus-tech {
+    color: var(--abt-red);
+    font-weight: 800;
+}
+
+.stat-label-tech {
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #E2E8F0;
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-sub-tech {
+    font-size: 0.72rem;
+    color: #94A3B8;
+}
+
+/* ==========================================================================
+   HTML FILE: about.html
+   SECTION 4: CORE IDEOLOGY - MISSION & VISION (Section Class: .ideology-section)
+   👉 Kashi olakhaychi: Mission card, Vision card, Center emblem badge, Quality banner
+   ========================================================================== */
+.ideology-section {
+    background-color: #F8FAFC;
+    background-image: 
+        radial-gradient(circle at 50% 50%, rgba(26, 58, 143, 0.04) 0%, transparent 65%),
+        linear-gradient(rgba(203, 213, 225, 0.4) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(203, 213, 225, 0.4) 1px, transparent 1px);
+    background-size: 100% 100%, 36px 36px, 36px 36px;
+    position: relative;
+    overflow: hidden;
+}
+
+.ideology-tag-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(237, 28, 36, 0.1);
+    color: var(--abt-red);
+    border: 1px solid rgba(237, 28, 36, 0.25);
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.ideology-headline {
+    font-size: clamp(2rem, 4vw, 2.7rem);
+    font-weight: 900;
+    color: #07192B;
+    margin-bottom: 14px;
+    line-height: 1.2;
+}
+
+.ideology-subtext {
+    font-size: 1.05rem;
+    color: var(--abt-text-muted);
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.ideology-grid-wrapper {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 32px;
+    align-items: center;
+    margin-top: 45px;
+    margin-bottom: 45px;
+    position: relative;
+}
+
+.ideology-card {
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 24px;
+    padding: clamp(20px, 2.5vh, 28px) clamp(18px, 2vw, 24px);
+    position: relative;
+    overflow: hidden;
+    transition: var(--abt-transition);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    z-index: 2;
+    height: 100%;
+}
+
+.card-mission {
+    box-shadow: 0 16px 40px rgba(0, 82, 204, 0.08);
+}
+
+.card-mission:hover {
+    transform: translateY(-8px);
+    border-color: rgba(0, 174, 239, 0.4);
+    box-shadow: 0 24px 55px rgba(0, 174, 239, 0.18);
+}
+
+.card-vision {
+    box-shadow: 0 16px 40px rgba(237, 28, 36, 0.08);
+}
+
+.card-vision:hover {
+    transform: translateY(-8px);
+    border-color: rgba(237, 28, 36, 0.4);
+    box-shadow: 0 24px 55px rgba(237, 28, 36, 0.18);
+}
+
+.ideology-ambient-glow {
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    filter: blur(50px);
+    pointer-events: none;
+    opacity: 0.18;
+    transition: opacity 0.4s ease;
+}
+
+.card-mission .ideology-ambient-glow {
+    background: #00AEEF;
+}
+
+.card-vision .ideology-ambient-glow {
+    background: #ED1C24;
+}
+
+.ideology-icon-circle {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+.card-mission .ideology-icon-circle {
+    background: rgba(0, 174, 239, 0.12);
+    color: #007BBF;
+}
+
+.card-vision .ideology-icon-circle {
+    background: rgba(237, 28, 36, 0.12);
+    color: #ED1C24;
+}
+
+.ideology-badge-tag {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.card-mission .ideology-badge-tag {
+    color: #007BBF;
+}
+
+.card-vision .ideology-badge-tag {
+    color: #ED1C24;
+}
+
+.ideology-card-title {
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: #07192B;
+    margin: 12px 0 14px 0;
+}
+
+.ideology-body-text {
+    font-size: 0.95rem;
+    color: #475569;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.ideology-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.ideology-feat-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #1E293B;
+}
+
+.card-mission .ideology-feat-item i {
+    color: #00AEEF;
+}
+
+.card-vision .ideology-feat-item i {
+    color: #ED1C24;
+}
+
+/* Center Emblem Badge */
+.ideology-center-badge {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ideology-emblem-circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #07192B;
+    border: 3px solid #ED1C24;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.ideology-emblem-circle i {
+    font-size: 1.3rem;
+    color: #00C6FF;
+    margin-bottom: 2px;
+}
+
+.ideology-emblem-circle span {
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+/* Quality Policy Banner */
+.ideology-quality-banner {
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 24px;
+    padding: clamp(18px, 2.5vh, 26px);
+    box-shadow: 0 16px 40px rgba(11, 42, 74, 0.05);
+    margin-top: 30px;
+}
+
+.quality-banner-inner {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.quality-badge-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(245, 158, 11, 0.12);
+    color: #D97706;
+    font-size: 0.75rem;
+    font-weight: 800;
+    padding: 4px 12px;
+    border-radius: 16px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.quality-title {
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: #07192B;
+    margin-bottom: 10px;
+}
+
+.quality-desc {
+    font-size: 0.92rem;
+    color: #64748B;
+    line-height: 1.65;
+    margin: 0;
+}
+
+.quality-checklist-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.quality-chk-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #1E293B;
+    background: #F8FAFC;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+}
+
+.quality-chk-item i {
+    color: #10B981;
+}
+
+/* ==========================================================================
+   HTML FILE: about.html
+   SECTION 5: WHY CHOOSE US (Section ID: #why-us, Theme: .dark-tech-theme)
+   👉 Kashi olakhaychi: 4 Dark Tech Feature Pillars (ISO 9001:2015, Prompt Support)
+   ========================================================================== */
+.why-us-section.dark-tech-theme {
+    background: linear-gradient(135deg, #07192B 0%, #0B192C 60%, #030C16 100%);
+    color: #FFFFFF;
+    position: relative;
+    overflow: hidden;
+}
+
+.why-grid-tech {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 45px;
+}
+
+.why-card-tech {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1.5px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 32px 24px;
+    transition: var(--abt-transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.why-card-tech:hover {
+    background: rgba(255, 255, 255, 0.07);
+    border-color: var(--abt-red);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 25px rgba(237, 28, 36, 0.2);
+}
+
+.why-icon-tech {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: rgba(237, 28, 36, 0.15);
+    color: var(--abt-red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    transition: var(--abt-transition);
+}
+
+.why-card-tech:hover .why-icon-tech {
+    background: var(--abt-red);
+    color: #FFFFFF;
+    transform: scale(1.1) rotate(5deg);
+}
+
+.why-card-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 12px;
+}
+
+.why-card-desc {
+    font-size: 0.88rem;
+    color: #94A3B8;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ==========================================================================
+   HTML FILE: about.html
+   SECTION 6: TESTIMONIALS & CLIENT REVIEWS (Section ID: #testimonials)
+   👉 Kashi olakhaychi: Customer Testimonial Cards & Star Ratings
+   ========================================================================== */
+.reviews-section.light-blue-theme {
+    background: #F4F7FA;
+    position: relative;
+}
+
+.reviews-slider-wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 45px;
+}
+
+.review-card-modern {
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 22px;
+    padding: 32px 28px;
+    box-shadow: 0 10px 30px rgba(11, 42, 74, 0.05);
+    transition: var(--abt-transition);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.review-card-modern:hover {
+    transform: translateY(-6px);
+    border-color: var(--abt-blue);
+    box-shadow: 0 18px 45px rgba(0, 174, 239, 0.15);
+}
+
+.review-stars {
+    color: #F59E0B;
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+    display: flex;
+    gap: 4px;
+}
+
+.review-text {
+    font-size: 0.95rem;
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 24px;
+    font-style: italic;
+}
+
+.reviewer-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border-top: 1px solid #F1F5F9;
+    padding-top: 18px;
+}
+
+.reviewer-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #07192B 0%, #0B2240 100%);
+    color: #FFFFFF;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.reviewer-name {
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: #07192B;
+    margin: 0;
+}
+
+.reviewer-role {
+    font-size: 0.78rem;
+    color: #64748B;
+    margin: 2px 0 0 0;
+}
+
+/* ==========================================================================
+   HTML FILE: about.html
+   SECTION 7: RESPONSIVE MEDIA QUERIES (Mobile & Tablet Styles)
+   👉 Kashi olakhaychi: Mobile, iPad & Laptop screen adjustments
+   ========================================================================== */
+@media (max-width: 1199px) {
+    .about-redesign-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .quality-banner-inner {
+        grid-template-columns: 1fr;
+    }
+    
+    .why-grid-tech {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stats-grid-tech {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 991px) {
+    .globe-hero-section {
+        min-height: 320px;
+        padding: 85px 0 25px 0;
+    }
+    
+    .about-card-container {
+        padding: 24px 16px;
+        border-radius: 20px;
+    }
+    
+    .ideology-grid-wrapper {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .ideology-center-badge {
+        display: flex;
+        justify-content: center;
+        margin: 10px auto;
+    }
+    
+    .reviews-slider-wrap {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .stats-grid-tech {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+    
+    .why-grid-tech {
+        grid-template-columns: 1fr;
+    }
+    
+    .collage-grid-modern {
+        grid-template-columns: 1fr;
+    }
+    
+    .quality-checklist-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stat-floating-bubble {
+        position: static;
+        margin-top: 15px;
+        justify-content: center;
+    }
+
+    .story-lead-card,
+    .client-commitment-card {
+        padding: 16px 14px;
+    }
+
+    .ideology-card {
+        padding: 24px 18px;
+    }
+}

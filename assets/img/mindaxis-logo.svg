@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 68" width="412" height="136" fill="none">
+  <defs>
+    <!-- Metallic Royal Navy Gradient for M Monogram -->
+    <linearGradient id="maNavyMain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B429D"/>
+      <stop offset="48%" stop-color="#03266B"/>
+      <stop offset="100%" stop-color="#01143B"/>
+    </linearGradient>
+    <linearGradient id="maNavyLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1452B8"/>
+      <stop offset="100%" stop-color="#021F59"/>
+    </linearGradient>
+    <!-- Metallic Gold Gradient for Swoosh & Text Accent -->
+    <linearGradient id="maGoldSwoosh" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B87108"/>
+      <stop offset="35%" stop-color="#E59B17"/>
+      <stop offset="68%" stop-color="#FAD34F"/>
+      <stop offset="100%" stop-color="#CE830C"/>
+    </linearGradient>
+    <linearGradient id="maGoldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECA41D"/>
+      <stop offset="55%" stop-color="#D1820B"/>
+      <stop offset="100%" stop-color="#AD6403"/>
+    </linearGradient>
+    <!-- Subtle Depth Drop Shadow -->
+    <filter id="maShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="1.1" stdDeviation="0.9" flood-color="#011233" flood-opacity="0.22"/>
+    </filter>
+    <!-- Clip path matching M monogram so white separation halo only appears over the blue bars -->
+    <clipPath id="mMonogramClip">
+      <polygon points="12,10 19.5,17.5 19.5,58 12,58"/>
+      <polygon points="21,19 27.5,25.5 27.5,58 21,58"/>
+      <polygon points="29,27 41,39 53,27 53,39 41,51 29,39"/>
+      <polygon points="54.5,25.5 61,19 61,58 54.5,58"/>
+      <polygon points="62.5,17.5 70,10 70,58 62.5,58"/>
+    </clipPath>
+  </defs>
+
+  <!-- ICON: Architectural Striped M + Dynamic Gold Swoosh + 3D Faceted Star -->
+  <g filter="url(#maShadow)">
+    <!-- Architectural 5-part M Monogram -->
+    <g>
+      <polygon points="12,10 19.5,17.5 19.5,58 12,58" fill="url(#maNavyMain)"/>
+      <polygon points="21,19 27.5,25.5 27.5,58 21,58" fill="url(#maNavyMain)"/>
+      <polygon points="29,27 41,39 53,27 53,39 41,51 29,39" fill="url(#maNavyLight)"/>
+      <polygon points="54.5,25.5 61,19 61,58 54.5,58" fill="url(#maNavyMain)"/>
+      <polygon points="62.5,17.5 70,10 70,58 62.5,58" fill="url(#maNavyMain)"/>
+    </g>
+
+    <!-- Crisp Cutout Separation Where Swoosh Crosses M -->
+    <g clip-path="url(#mMonogramClip)">
+      <path d="M 5 59.8 C 27 66.2, 59 52.8, 77 18.2 C 57.5 47.0, 28 60.8, 5 59.8 Z"
+            fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.0" stroke-linejoin="round" opacity="0.94"/>
+    </g>
+
+    <!-- Sweeping Metallic Gold Swoosh Ribbon -->
+    <path d="M 5 59.6 C 27 66.2, 58.8 53.0, 77.0 18.3 C 77.3 17.8, 76.4 17.4, 75.8 18.1 C 57.4 46.6, 28 60.4, 5 59.6 Z"
+          fill="url(#maGoldSwoosh)"/>
+    <!-- Subtle sunlit specular highlight edge -->
+    <path d="M 10 60.2 C 29 60.8, 56.8 47.4, 76.1 18.3"
+          stroke="#FFF3B0" stroke-width="0.65" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- 3D Faceted 5-Point Metallic Gold Star (center 77.6, 11.6) -->
+    <g transform="translate(77.6, 11.6)">
+      <polygon points="0,0 0,-8 2.2,-2.6" fill="#C97E0A"/>
+      <polygon points="0,0 -2.2,-2.6 0,-8" fill="#FFE787"/>
+      <polygon points="0,0 -7.6,-2.5 -2.2,-2.6" fill="#F9C938"/>
+      <polygon points="0,0 -3.5,1.2 -7.6,-2.5" fill="#D58A0E"/>
+      <polygon points="0,0 -4.7,6.5 -3.5,1.2" fill="#F4BA2B"/>
+      <polygon points="0,0 0,3.2 -4.7,6.5" fill="#A96204"/>
+      <polygon points="0,0 0,3.2 4.7,6.5" fill="#DF9614"/>
+      <polygon points="0,0 3.5,1.2 4.7,6.5" fill="#9E5903"/>
+      <polygon points="0,0 3.5,1.2 7.6,-2.5" fill="#F5BC2E"/>
+      <polygon points="0,0 2.2,-2.6 7.6,-2.5" fill="#B86F06"/>
+      <polygon points="0,-8 2.2,-2.6 7.6,-2.5 3.5,1.2 4.7,6.5 0,3.2 -4.7,6.5 -3.5,1.2 -7.6,-2.5 -2.2,-2.6"
+               stroke="#9E5903" stroke-width="0.35" stroke-linejoin="round" fill="none"/>
+    </g>
+  </g>
+
+  <!-- WORDMARK: Mind Axis / Innovation Pvt Ltd / — IT Solutions — -->
+  <g font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <!-- Mind Axis (flush left at x=85, ends ~201) -->
+    <text x="85" y="36.5" font-size="22.5" font-weight="800" letter-spacing="-0.3">
+      <tspan fill="#021D58">Mind</tspan><tspan dx="4" fill="url(#maGoldText)">Axis</tspan>
+    </text>
+
+    <!-- Innovation Pvt Ltd (matched flush width to Mind Axis) -->
+    <text x="85.5" y="49" font-size="9.5" font-weight="600" fill="#173060" letter-spacing="1.7">Innovation Pvt Ltd</text>
+
+    <!-- Gold Divider Rules + IT Solutions (balanced breathing gaps, flush 86..199) -->
+    <line x1="86" y1="56.5" x2="111" y2="56.5" stroke="#C88A22" stroke-width="1.25" stroke-linecap="round"/>
+    <text x="142.5" y="59.2" font-size="8.2" font-weight="700" fill="#173060" text-anchor="middle" letter-spacing="0.6">IT Solutions</text>
+    <line x1="173" y1="56.5" x2="198" y2="56.5" stroke="#C88A22" stroke-width="1.25" stroke-linecap="round"/>
+  </g>
+</svg>
