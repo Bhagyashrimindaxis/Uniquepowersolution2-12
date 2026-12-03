@@ -568,3 +568,20 @@
         height: 38px;
     }
 }
+
+@media (max-width: 576px) {
+    .gal-hero {
+        padding: 26px 0 22px;
+    }
+
+    .gal-stats-row {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .pin-card {
+        margin-bottom: 16px;
+        border-radius: 14px;
+    }
+}

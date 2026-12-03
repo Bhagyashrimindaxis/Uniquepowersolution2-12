@@ -949,7 +949,16 @@
     .fab-top      { bottom: 24px; }
 }
 
+@media (max-width: 480px) {
+    .prod-filter-strip {
+        top: 64px;
+    }
+}
+
 @media (max-width: 360px) {
+    .prod-filter-strip {
+        top: 60px;
+    }
     .prod-hero { padding: 30px 0 24px; }
     .prod-hero-title { font-size: 1.55rem; }
     .prod-filter-tabs {
@@ -1169,6 +1178,14 @@
     .pd-rc-list {
         grid-template-columns: 1fr;
         padding: 12px 18px 16px 18px;
+    }
+    .pd-rc-list li {
+        padding: 10px 6px;
+        gap: 10px;
+    }
+    .pd-rc-list li a,
+    .pd-rc-list li span {
+        font-size: 14px;
     }
 }
 

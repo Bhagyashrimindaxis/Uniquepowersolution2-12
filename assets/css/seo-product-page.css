@@ -854,3 +854,105 @@
     margin-bottom: 0;
 }
 
+/* ==========================================================================
+   MOBILE & TABLET RESPONSIVENESS FOR ALL SEO PRODUCT PAGES
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    .product-one.for-seo {
+        padding: 18px 0 24px;
+    }
+    .product-pic img {
+        max-height: 250px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .page-header-seo {
+        padding: 20px 0 16px;
+    }
+    .page-header-seo .page-header__title {
+        font-size: clamp(1.3rem, 5vw, 1.65rem);
+        line-height: 1.3;
+    }
+    .page-header-seo .breadcrumb-seo {
+        flex-wrap: wrap;
+        font-size: 12.5px;
+        row-gap: 4px;
+    }
+    .forHeadingOne {
+        font-size: 18px;
+        padding: 10px 12px;
+        margin-bottom: 16px;
+    }
+    .forHeadingTwo {
+        font-size: 16px !important;
+        padding: 8px 12px;
+    }
+    .for-seo .col-md-7,
+    .for-seo .col-lg-7 {
+        margin-top: 18px;
+    }
+    .product-info-card {
+        height: auto;
+        padding: 14px 16px;
+    }
+    .for-seo .table-responsive {
+        max-width: 100%;
+        -webkit-overflow-scrolling: touch;
+    }
+    .quick-support-seo {
+        padding: 24px 0;
+        text-align: center;
+    }
+    .quick-support-seo .qs-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 14px;
+    }
+    .quick-support-seo h3 {
+        font-size: 19px;
+    }
+    .quick-support-seo .qs-actions {
+        justify-content: center;
+        width: 100%;
+    }
+    .btn-cta-wh,
+    .btn-cta-dk {
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 576px) {
+    .forHeadingOne {
+        font-size: 16.5px;
+    }
+    .product-info-card {
+        text-align: left !important;
+    }
+    .for-seo p,
+    .for-product ul li,
+    .product-list-li ul li,
+    .seo-multi-col-list li {
+        font-size: 14px;
+    }
+    .for-seo table th,
+    .for-seo table td {
+        padding: 9px 10px;
+        font-size: 13px;
+    }
+    .faq-header {
+        padding: 10px 12px;
+    }
+    .faq-header h4 {
+        font-size: 14px;
+    }
+    .pd-rc-list li {
+        padding: 10px 6px;
+        gap: 10px;
+    }
+    .pd-rc-list li a,
+    .pd-rc-list li span {
+        font-size: 14px;
+    }
+}
+

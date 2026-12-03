@@ -71,7 +71,9 @@
 .pd-breadcrumb-strip .prod-breadcrumb {
     display: flex;
     align-items: center;
-    gap: 10px;
+    flex-wrap: wrap;
+    row-gap: 4px;
+    gap: 8px 10px;
     font-size: 14px;
     color: #94A3B8;
 }
@@ -283,6 +285,7 @@
 
 .pd-info {
     padding-top: 4px;
+    min-width: 0;
     animation: slideRightToLeft 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
@@ -726,10 +729,28 @@
     .pd-spec-card {
         padding: 18px 14px;
         border-radius: 14px;
+        overflow-x: auto;
     }
     .pd-spec-table td {
         padding: 8px 6px;
         font-size: 12.5px;
+        word-break: break-word;
+        overflow-wrap: anywhere;
+    }
+    .pd-thumb-item {
+        width: 60px;
+        height: 60px;
+    }
+    .pd-trust-row {
+        gap: 12px;
+    }
+    .pd-rc-list li {
+        padding: 10px 6px;
+        gap: 10px;
+    }
+    .pd-rc-list li a,
+    .pd-rc-list li span {
+        font-size: 14px;
     }
     .pd-feature-list li {
         padding: 7px 10px;
@@ -1087,6 +1108,7 @@
         padding: 0;
     }
     .pd-rc-list {
+        grid-template-columns: 1fr;
         padding: 12px 18px 16px 18px;
     }
 }

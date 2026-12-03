@@ -1147,4 +1147,43 @@
     .ideology-card {
         padding: 24px 18px;
     }
+
+    .globe-hero-section {
+        min-height: auto;
+        padding: 36px 0 28px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .globe-hero-section {
+        padding: 28px 0 24px 0;
+    }
+
+    .about-hero-badge {
+        font-size: 0.7rem;
+        padding: 5px 12px;
+        line-height: 1.35;
+    }
+
+    .ideology-headline {
+        font-size: clamp(1.5rem, 6vw, 1.9rem);
+    }
+
+    .quality-banner-card {
+        padding: 24px 16px;
+        border-radius: 18px;
+    }
+
+    .why-card-tech {
+        padding: 22px 16px;
+    }
+
+    .stat-item-tech {
+        padding: 8px 10px;
+    }
+
+    .btn-globe-action {
+        font-size: 0.82rem;
+        padding: 6px 16px 6px 6px;
+    }
 }
