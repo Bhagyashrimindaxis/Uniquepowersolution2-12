@@ -30,7 +30,7 @@
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400;1,14..32,500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/styles.css?v=4.4">
+    <link rel="stylesheet" href="assets/css/styles.css?v=4.7">
     <link rel="stylesheet" href="assets/css/products.css?v=4.4">
     <meta name="robots" content="index, follow" />
     <meta name="revisit-after" content="7 days" />
@@ -687,7 +687,26 @@
         </button>
     </div>
 
-    <script src="assets/js/script.js?v=4.0"></script>
+    <script src="assets/js/script.js?v=4.5"></script>
+    <script>
+        window.toggleRcSection = function () {
+            var b = document.getElementById('rcBody');
+            var btn = document.getElementById('rcToggleBtn');
+            var h = document.getElementById('rcHeader');
+            if (!b) return;
+            var o = b.classList.toggle('open');
+            if (btn) btn.classList.toggle('open', o);
+            if (h) h.classList.toggle('open', o);
+        };
+        document.querySelectorAll('.pd-rc-list li').forEach(function (li) {
+            li.addEventListener('click', function (e) {
+                var a = li.querySelector('a');
+                if (a && e.target !== a) {
+                    window.location.href = a.getAttribute('href');
+                }
+            });
+        });
+    </script>
     <script>
         (function () {
             'use strict';
